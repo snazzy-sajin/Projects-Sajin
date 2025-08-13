@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>To do list Web</title>
+    <link rel="stylesheet" href="to-do.css">
+</head>
+
+<body>
+    <h1>To-Do list Web </h1>
+     <div class="tasks-container" id="taskscontainer">
+        <div class="task-box"> 
+            <h2>Task Header</h2> 
+            <p>Task description</p>
+            <button class="delete-btn" onclick="deletetask(this)">Delete</button> 
+        </div>
+    </div>
+
+<div class="add-task-form" id="addtaskform">
+    <input type="text" placeholder="Enter the task Header" id="tasktitle"> 
+    <input type="text" placeholder="Enter the task description" id="taskdesc"> 
+    <button class="add-task-btn" onclick="addtask()">Add</button>
+
+</div>
+
+<button class="add-btn" onclick="showaddtaskform()">+</button>
+</body>
+<script src="to-do.js"></script>
+</html>
